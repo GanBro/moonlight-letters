@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-page="release" data-template="3.0.0" data-build="1rirgup" data-theme="moonlight"><head>
+<html lang="zh-CN" data-page="release" data-template="3.0.0" data-build="10qzzlh" data-theme="moonlight"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
@@ -922,7 +922,7 @@ dialog::backdrop { background: #1b1327a6; backdrop-filter: blur(2px); }
 </head>
 <body>
 
-<div id="toast" role="status" aria-live="polite" data-kind="">正在打包…</div>
+<div id="toast" role="status" aria-live="polite" hidden=""></div>
 
 <div id="update-bar" role="alert" hidden="">
   <span>线上有更新的版本。</span>
@@ -954,7 +954,7 @@ dialog::backdrop { background: #1b1327a6; backdrop-filter: blur(2px); }
     </div>
   </section>
 
-  <section id="album">
+  <section id="album" hidden="">
     <div class="space-shell">
       <aside class="rail">
         <button type="button" class="rail-brand" data-go="home" aria-label="月光来信首页">
@@ -970,7 +970,7 @@ dialog::backdrop { background: #1b1327a6; backdrop-filter: blur(2px); }
           <button type="button" data-go="settings" aria-current="false"><span aria-hidden="true">⚙</span>设置</button>
         </nav>
         <div class="rail-end">
-          <span id="identity" class="identity">ganbro · 已解锁</span>
+          <span id="identity" class="identity"></span>
           <button type="button" id="lock" class="rail-lock">锁上空间</button>
         </div>
       </aside>
@@ -981,53 +981,8 @@ dialog::backdrop { background: #1b1327a6; backdrop-filter: blur(2px); }
           <button type="button" id="save" class="subtle">导出加密包</button>
         </header>
         <div id="reminder" hidden=""></div>
-        <div id="dirty-flag">有未发布的修改 · 导出加密包后才会更新线上</div>
-        <div id="room" data-room="home">
-      <div class="space-hero">
-        <div class="hero-copy">
-          <p class="hero-kicker">相伴第 749 天</p>
-          <h2>月光来信 · 演示空间</h2>
-          <p id="hero-caption">从 2024年11月18日 走到今天，一共 749 天。</p>
-          <div class="actions hero-actions">
-            <button type="button" data-edit="memories">写一段回忆</button>
-            <button type="button" class="hero-secondary" data-go="photos">翻照片墙</button>
-          </div>
-        </div>
-        <div class="hero-art" aria-hidden="true"><i></i><i></i><i></i><b>✦</b><b>✧</b><b>✦</b></div>
-      </div>
-      <div class="metrics">
-        <button type="button" data-go="memories"><span>回忆</span><strong>3</strong></button>
-        <button type="button" data-go="photos"><span>照片</span><strong>4</strong></button>
-        <button type="button" data-go="wishes"><span>待实现心愿</span><strong>2</strong></button>
-        <button type="button" data-go="letters"><span>来信</span><strong>2</strong></button>
-      </div>
-      <div class="home-grid">
-        <section class="surface feed" aria-labelledby="recent-title">
-          <header><h2 id="recent-title">最近的回忆</h2><button type="button" class="text-button" data-go="memories">全部回忆 <span aria-hidden="true">→</span></button></header>
-          <div>
-      <button type="button" class="feed-row" data-edit="memories" data-id="imgowzahb2ux">
-        <span>她第一次说喜欢我</span>
-        <span class="feed-meta">2026.12.01</span>
-      </button>
-      <button type="button" class="feed-row" data-edit="memories" data-id="4mqteu63t1fv">
-        <span>第一次一起过冬</span>
-        <span class="feed-meta">2026.11.20</span>
-      </button>
-      <button type="button" class="feed-row" data-edit="memories" data-id="3unnvqgf0ypb">
-        <span>那天忘了带伞</span>
-        <span class="feed-meta">2024.12.08</span>
-      </button></div>
-          <p class="caption">最近一次：2026年12月1日 · 纪念</p>
-        </section>
-        <section class="surface feed" aria-labelledby="coming-title">
-          <header><h2 id="coming-title">下一个约定</h2><button type="button" class="text-button" data-go="dates">打开日历 <span aria-hidden="true">→</span></button></header>
-          <div><button type="button" class="feed-row" data-go="dates">
-           <span>去看海</span>
-           <span class="feed-meta">2026.12.20 · 12月20日</span>
-         </button>
-         <p class="caption">14 天后。</p></div>
-        </section>
-      </div></div>
+        <div id="dirty-flag" hidden=""></div>
+        <div id="room" data-room="home"></div>
       </div>
     </div>
   </section>
@@ -1071,7 +1026,7 @@ dialog::backdrop { background: #1b1327a6; backdrop-filter: blur(2px); }
   </div>
 </dialog>
 
-<script type="application/json" id="vault">{"version":3,"slots":[{"user":"ganbro","salt":"rNv63zR16ifXCuzem7BbtQ==","box":{"iv":"xCX6jSRyxmWkXr1N","data":"Il64b7WceIkod2YfotYpNebMMV4RcOIdLtJ0/TiXP4EquwochMYyxXAQjBfkQE94"}},{"user":"收月人","salt":"yCxctXR1aUvF25NmXMXPQg==","box":{"iv":"NsCYErTePxoI5yuL","data":"+l4Axl4HKwJBWBzcPxuQdl0Fp2IFS/ihkfTK266IW24Qs05zpBIwuxeudWEENIE3"}}],"content":{"iv":"DpjaWTkCOG3LHYuq","data":"yMzCeLP9v6JHlHAqonVAv4kD8wmUpo3DexdxmblSVVgeCVQ1TvQAiHmdvdi09Sv05lhGK02ci87CdLlAydZXXqkEFy0jSoaScjPYNVQpcwcn7ExRMTezsjbkYhYRmv5KKADruf1dmeB+UvDCF8aLrUFgw1DD+jI3KKY47EFNg1QLtGI4BnDfgWt6HLqHbVafJ53rtuzBQFeVtyb51JQx+hPigKU932BuhRcyNdyLnK0NX70O/EUtbQCH6HiMJVW8oLwFZU/RQ49aMDsbMmTKM+sjyDqasVui2AP46aCrYjT9cw4cj02LiwlufrnUY5DFwRV+fjj33hL9G+q/luufe3xPo1rN95Q6bV2KKCC4BcPylTzfSObJnHPR0gYMCeRXxyVs0vWy+vI3skGrQ3rUNUWQBvst2z0MqwdSD4825URfswDXtz23FL1ICSUs3Y0UltE3aS/PTzFoiJIn0YaXBc7Qg4T9uccrh2nnOLx9gS8xEtrirIE4JP1y5YBprODsGjHJhyEatwh1pU402gSJClWucTGwtLBzpTudJYj6MzihSnhh8iH6eFDlv0+/6iC33Ukj9kSIepfwWqftY9RfFecs0XhgGYIvjR2813aqvxgyt5sUqiC9drj6YX1V1hwkJCky/1bS0QabK2gAbZOwM92hD2jW3VkgXM2Kj/SNx2o1UlTrYeHrAv7hymOamfqYrsy42pZAHVgL/Mkq4zowVZ85bwPTkWt6hV7HlQvUY7ttUKlI3RagTbDjn7SwJMz5DncJ+jPd+IcGbPj05sc/TYTLMFDNBCdKe0NSyx7uwrD4s3iS3EEeR16ZfymG+VCfRQo0z5TzV50S0ngk1mRbtUOlCK078vsu3hsrG5iTARBmVaHQNEV6zIc7pvzAvnFbh/He5Ybu/+3eFIxCpM7ngCjVcCTEWiIe+BYXMKwU4icCWbqbmurx9R7oeqa/r4U1McoFg0fHV7LVVfyzLvgPWnOEJ5Z/HdAlFLrggEnTrdYX93m/fwM1F/h9OV7yl5AzcHyxPhlwzRmuOYlIOHT4szRxcqibCHd1dzK+iYnqh6g0xPyqyNGmWqXMoUvDVylsgeeQYsMQEOwrbzlPhknDjfs57OIEtwX6CWER0zno7K/8l+2sjTIeIx6SiBXuPNODO9LcMqmNwyoDQKeoMIQxBbQjuRJnCMLjB73mte57EL28EeGY1RxACx9cAd8myDgP94lONHFd1eLcPPCwvqwWZXsJR3K+YyOa1RKp4C3PvYRfqbUeLm8Kmb9tnPgWFkpmYtdS3nHfuNXPMp949QDFI1LGatRnBLnCF1fXsJLH29qwhqaTbVRamTPMXGQlqkZ70CUOp3Lg5lwsfpbVDqMpRtN3u9srB55Jt34xVQohafq5cy6WNxxOezPoRc4jRMwfpJHlQEeNj2QCbZ1JcvNP7Wxz/EyQ7+jUj2pXzYEYb61kYrj3fT4wPfVL1t78iwlBmwD7bhFB931LP5fVcFGgERMKl4Zgr2aH+mceDG7atBrFzn7B6AoFblXwPwGFHeXS8f5J0BG1dlfIMPXJ3mM08hvqXW3YKjlTFtVGRnDtlOXLyOUcL4cI+pfkcIb8JRjP8MWMlOuMe78IFxQgQ7IX51uk3sV6OZ/TmP5oqKlDDwu5Teyx45SI8DHdZNzubbwzcPeWiSiY7nz0NNmpPpjMGKVjrjU7huOze1vDjuu/5nM8sG6PtPRM420nEcjNHGrMe5gIv3hsBZ4oAyHu78MbXyqIR986TOMlYK9PFHOniJoH+8j7OX1vObE1wU9CtQxT44xfD2JAxwbd3eq357VkwuE8NL4OZnGkJKBWpDNFSMto5Ox9HTkZAYUGB2ip3POcqVN0WJ5TcsP3th49NxRQhOhYZmnFDbmxev9S651H8CF9pqXigu24LxQu5j1bFwoOeEcUGaUwi0vrAEQ4c48HwGsXXaobMjAZnqPykO/MID+v+jH3tGsQQoTQBSfm8twUheaoAvxroGphol+Zf0YAhCm3yKd8g80EtN+khxk1uGZK2j3YRgQYkohHmgyD4EVM0+fV2Ku7UXPFMcsLmm+ytSS9aU/Z5tMDG0QDCx51NLdU3XNJ1qIsgD6nV0H4c3huQXknoEImLRMWrfZ+CE1ZwqGMQiKS4DbWvgCoOZIOqXhkGI2MMud1MqVLIazWSRWplXwrW1ISFqpP6lSXFhvZcffnLIph0cnnWT/oHBftP01z56DNRcNimpd7sgYEUt5AI53TVplXK5fjthLCiJ+EsNLfw1sYmCe/u3C6Jbuglmz1zAkRffE55WtQYna4o1MUi1P0u6yAtmta703M0ezOKF0lSakvlhSQi3B5KjOsZ7fqKAZT9vZpSW/5fBXYV/MNqNCG2NfXmq14j3PsYSV3LrspZDgTsGQ+fhYEcxscr2aoFh89zLdijs2d1u04LuCZTBnRwyCskwi0gcyHvCFSlWGm6gKCMRU99lm7dm/4GajKCs8MPPA4/rlKB7CJAMO/VRB8qTMoygqHCRRQ1wjSbfDLfErgtu2jbOuVCQyknd6LDMzZ2vxvgx5wOfwclK6e/zrZ2bD+I3SgY+gUG2uNiYIjD7yqx6sjdDsQBbwHqjicAPsDn/21fsNJ71PiugVWuibyXc0AkpMO+d7EG1iTKUEHTdAgazUoCoV5orlnmVDQy7OUdAmGV7/hxSL2E1R4J85yWPOKoqgMl0/LoKy9PGF8uyIiHfdWOlN5pWNZNAxatAZyEZkA52EwrSTJXVgBhA6Scecy31cJLtGYu+DCNPNRe3wGHYvTBjwCIOMl4F2tt9IcggAdKQqDRcp2POEHs2e1J7Ax/pxnxkuZ0iZauIob7vDiJ2GD82fZ/Ab5pF/tRkST8DOGq5+I62S0Az6WOZzQ60HJ70G+EVtnZ+gMkvGe0lXZeDpBXd9+j7pFOM/Taj0i6VHYnxUUp145W5I3nq1E+cwPeosW+4rxvixOG7b8/ur5Tgvl/cpWRjz8lHA72/ueJ7e6SBdQpEOHyoyikIO8QrZG63BpYStNkVEjBZ1kcPy0MfoyQSzHdAvXEc+Slhx9qdaN/qw51qahjEifSUIb7yCzbdolqUMVgFAWkogHxuwgFXBE34JfGVC3dJ8js+0+Xxp07JnRjrr0O3yXJoWkJ5NvpyeTi6+8Auc6fiDoxsIdCT6f/BFuI4JP/vtdVhXmzmDzJoYsBUPFHWCwWLmRmf0Mcqo72Ks/X3hM5CWVeSoMUlb+PMSxKuqlvqUjLjPCQYkR+pwFyc+Kie/QJrtY2L8GhhCFOlhfJtA8kuK+3wCv7OMb6nkBK82l5IqcJpwYYLWm9sRCkqV2QZg9ZFYE9WvDUoOJhKES/68ZwppfHPwepC9pQm8d36S3yM0J42W789gFcVnUioq2BwRZGLzqmBW5tppbb/XXaRQ7GIFWr9JqpnCIxxS9FXZl02rZBVR8mio+vqMZsLatAjywHsDGBx2oMiCYjNE2JTmQjPCOb1iHe6e05bDbaSt/xPCJEoNC/tJm"},"media":"media","weak":true}</script>
+<script type="application/json" id="vault">{"version":3,"slots":[{"user":"ganbro","salt":"baSeL4niG5EIKhKWxu2cqw==","box":{"iv":"hS6Cpu9fNzUarnjY","data":"/FxRHErugsvNWQHta6Qc5wzB8DPE+D25DkDsdD/FLJvcwVRq9VOhmr67jxorQe4w"}},{"user":"收月人","salt":"YaKvIBnU/PoAfeSsymbTGw==","box":{"iv":"4MbMQSciM1k0KNlr","data":"89ronRgi0xkIiK9xMpYVr0SiD8rdYf+DhjEiM0uOhg3cwna4n1Icx6BaAkYTaLmI"}}],"content":{"iv":"FTm1detFHdfq880D","data":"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"},"media":"media","weak":true}</script>
 <script>
 /* ===== js/core.js ===== */
 /* 月光来信 v3 · 基础工具（无依赖，经典脚本，挂到 window.ML.core） */
@@ -2018,12 +1973,44 @@ dialog::backdrop { background: #1b1327a6; backdrop-filter: blur(2px); }
     return hash.toString(36);
   }
 
-  /** 由当前页面克隆出可发布的 HTML（去掉制作页专用节点）。 */
+  /** 由当前页面克隆出可发布的 HTML（去掉制作页与运行时临时状态）。 */
   function buildHtml() {
     const cloneDoc = document.documentElement.cloneNode(true);
     cloneDoc.dataset.page = 'release';
     cloneDoc.querySelectorAll('[data-maker]').forEach((node) => node.remove());
     cloneDoc.querySelectorAll('dialog[open]').forEach((node) => node.removeAttribute('open'));
+
+    // 清掉运行时的临时 UI：否则「正在打包…」这类提示会被封进发布页
+    const toast = cloneDoc.querySelector('#toast');
+    if (toast) {
+      toast.hidden = true;
+      toast.textContent = '';
+      toast.removeAttribute('data-kind');
+    }
+    const updateBar = cloneDoc.querySelector('#update-bar');
+    if (updateBar) updateBar.hidden = true;
+    const room = cloneDoc.querySelector('#room');
+    if (room) {
+      room.innerHTML = '';
+      room.dataset.room = 'home';
+    }
+    const reminder = cloneDoc.querySelector('#reminder');
+    if (reminder) {
+      reminder.hidden = true;
+      reminder.innerHTML = '';
+    }
+    const dirty = cloneDoc.querySelector('#dirty-flag');
+    if (dirty) {
+      dirty.hidden = true;
+      dirty.textContent = '';
+    }
+    for (const id of ['#album', '#fatal', '#gate']) {
+      const node = cloneDoc.querySelector(id);
+      if (node) node.hidden = true;
+    }
+    const identity = cloneDoc.querySelector('#identity');
+    if (identity) identity.textContent = '';
+
     if (!state.vault) throw new Error('空间还没有加密数据，无法生成网站文件');
     const id = buildId(state.vault);
     cloneDoc.dataset.build = id;
